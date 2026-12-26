@@ -12,7 +12,11 @@
           fetch="https://github.com/LineageOS"
           clone-depth="1" />
 
-  <!-- Replace the stock LineageOS projects with the aos forks. -->
+  <remote name="garuda"
+          fetch="https://github.com/GARUDAOS"
+          clone-depth="1" />
+
+  <!-- Replace the stock LineageOS projects with the GARUDAOS forks (gos branch). -->
   <remove-project name="LineageOS/android_frameworks_base" />
   <remove-project name="LineageOS/android_packages_apps_Settings" />
   <remove-project name="LineageOS/android_frameworks_native" />
@@ -22,33 +26,33 @@
 
   <project name="android_frameworks_base"
            path="frameworks/base"
-           remote="gemstone_charvik"
-           revision="aos" />
+           remote="garuda"
+           revision="gos" />
 
   <project name="android_frameworks_native"
            path="frameworks/native"
-           remote="gemstone_charvik"
-           revision="aos" />
+           remote="garuda"
+           revision="gos" />
 
   <project name="android_frameworks_av"
            path="frameworks/av"
-           remote="gemstone_charvik"
-           revision="aos" />
+           remote="garuda"
+           revision="gos" />
 
   <project name="android_packages_apps_Settings"
            path="packages/apps/Settings"
-           remote="gemstone_charvik"
-           revision="aos" />
+           remote="garuda"
+           revision="gos" />
 
   <project name="android_build_soong"
            path="build/soong"
-           remote="gemstone_charvik"
-           revision="lineage-24.0" />
+           remote="garuda"
+           revision="gos" />
 
   <project name="android_device_lineage_sepolicy"
            path="device/lineage/sepolicy"
-           remote="gemstone_charvik"
-           revision="lineage-24.0" />
+           remote="garuda"
+           revision="gos" />
 
   <!-- Unified gemstone + SM6375 common device tree -->
   <project name="Unified_SM6375_Device_Tree_Common-Gemstone"
@@ -80,6 +84,7 @@
            remote="gemstone_lineage"
            revision="lineage-24.0" />
 
+  <!-- Signing keys -->
   <project name="gemstone_signing_keys"
            path="vendor/lineage-priv/keys"
            remote="gemstone_charvik"
